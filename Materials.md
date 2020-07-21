@@ -5,4 +5,4 @@
 * Mike's perspective on folks coming from the other side of things ([biologists trying to learn bioinformatics](https://astrobiomike.github.io/about/))
 
 ### Tuesday, 21 July
-* Ran's DNA Sequencing in Microbial Ecology ([powerpoint](https://ndownloader.figshare.com/files/24020888))
+* Ran's DNA Sequencing in Microbial Ecology ([pdf](https://ndownloader.figshare.com/files/24021116))

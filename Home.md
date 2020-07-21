@@ -10,6 +10,6 @@ The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship pro
 
 # Wiki contents
 
-* [**Materials**](materials)
+* [**Presented material**](presented-material)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

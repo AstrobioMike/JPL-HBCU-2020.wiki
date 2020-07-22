@@ -4,12 +4,13 @@
 <br>
 <br>
 
-The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship program. For our project, we are comparing different metagenomic, read-based classification tools. This wiki will be updated throughout the project. 
+The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship program. For our project, we are comparing different metagenomic, read-based, taxonomic classification tools. This wiki will be updated throughout the project and then remain here afterwards 🙂 
 
 ---
 
 # Wiki contents
 
 * [**Presented material**](presented-material)
+* [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

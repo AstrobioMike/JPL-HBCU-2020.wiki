@@ -10,7 +10,7 @@ We manage our resources through [Jetstream](https://use.jetstream-cloud.org/appl
 
 <br>
 <p align="center">
-<a href="https://i.imgur.com/Dp6hegd.png"><img src="https://i.imgur.com/Dp6hegd.png" width="75%"></a>
+<img src="https://i.imgur.com/Dp6hegd.png" width="75%">
 </p>
 <br>
 

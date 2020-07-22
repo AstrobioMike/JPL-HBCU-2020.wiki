@@ -18,7 +18,7 @@ Which brings us to:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/GDmsvyC.png" width="75%">
+<img src="https://i.imgur.com/GDmsvyC.png" width="60%">
 </p>
 <br>
 
@@ -43,7 +43,7 @@ Click on "CREATE NEW PROJECT", name it whatever you'd like, and optionally add a
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/LZJfQZ5.png" width="75%">
+<img src="https://i.imgur.com/LZJfQZ5.png" width="50%">
 </p>
 <br>
 
@@ -60,7 +60,7 @@ Now we are ready to launch a computer ("instance")! We first want to click on "N
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/nexS6GP.png" width="75%">
+<img src="https://i.imgur.com/nexS6GP.png" width="25%">
 </p>
 <br>
 
@@ -68,7 +68,7 @@ Now we need to select an "image" to use for our "instance". This is just the typ
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/m6ndANn.png" width="75%">
+<img src="https://i.imgur.com/m6ndANn.png" width="60%">
 </p>
 <br>
 
@@ -76,7 +76,7 @@ Then it will either be at the top already, or we can find it by beginning to typ
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/fVdcanF.png" width="75%">
+<img src="https://i.imgur.com/fVdcanF.png" width="60%">
 </p>
 <br>
 
@@ -91,7 +91,7 @@ So at the end, things should look something like this (though the green bars at 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/l5J41Sy.png" width="75%">
+<img src="https://i.imgur.com/l5J41Sy.png" width="60%">
 </p>
 <br>
 
@@ -99,7 +99,7 @@ Now, when we click "LAUNCH INSTANCE", the window will change and say "LAUNCHING"
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/wdm4KGy.png" width="75%">
+<img src="https://i.imgur.com/wdm4KGy.png" width="25%">
 </p>
 <br>
 
@@ -124,7 +124,7 @@ We have at least 2 ways we can access our new computing environment. One way is 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/ghwe5eB.png" width="75%">
+<img src="https://i.imgur.com/ghwe5eB.png" width="25%">
 </p>
 <br>
 
@@ -135,7 +135,7 @@ One way we can access our computers is through a web-browser. The address is our
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/S7NzPjK.png" width="75%">
+<img src="https://i.imgur.com/S7NzPjK.png" width="25%">
 </p>
 <br>
 
@@ -143,11 +143,11 @@ Hitting enter will bring us to a password entry box:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/AgDqTwT.png" width="75%">
+<img src="https://i.imgur.com/AgDqTwT.png" width="25%">
 </p>
 <br>
 
-While we'll tell you while together, or write me on slack for it. But after entering the password, we'll have a screen like this:
+Which we'll tell you while together, or write me on slack for it. But after entering the password, we'll have a screen like this:
 
 <br>
 <p align="center">

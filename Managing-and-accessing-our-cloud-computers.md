@@ -21,50 +21,64 @@ Which brings us to:
 <img src="https://i.imgur.com/GDmsvyC.png" width="75%">
 </p>
 <br>
+
 This option should be on "XSEDE", and after clicking continue, we can enter our username and password to sign in to JetStream, and our home screen should look something like this: 
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/a06yMuy.png" width="75%">
 </p>
+<br>
 
 # Creating a "project"
 Starting up and handling our computers happens in the "Projects" tab at the top. After clicking that tab, you will see a screen like this (though with no projects at first):
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/qDFp2Vh.png" width="75%">
 </p>
+<br>
 
 Click on "CREATE NEW PROJECT", name it whatever you'd like, and optionally add a description:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/LZJfQZ5.png" width="75%">
 </p>
+<br>
 
 Once that is done, click the project to enter it:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/ZXTpcLL.png" width="75%">
 </p>
+<br>
 
 # Starting up a computer ("instance")
 Now we are ready to launch a computer ("instance")! We first want to click on "NEW", then "Instance":
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/nexS6GP.png" width="75%">
 </p>
+<br>
 
 Now we need to select an "image" to use for our "instance". This is just the type of computer we want to start (like which operating system, any specific programs and configurations we may have wanted already). We have one prepared for us called "JPL-Summer-2020". To find it, in the pop-up screen, we need to select the "Show All" tab at the right:
 
----
+<br>
 <p align="center">
 <img src="https://i.imgur.com/m6ndANn.png" width="75%">
 </p>
+<br>
 
 Then it will either be at the top already, or we can find it by beginning to type the name "JPL-Summer-2020":
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/fVdcanF.png" width="75%">
 </p>
+<br>
 
 After selecting it, we are brought to the following screen, with a few options we want to check:
 
@@ -75,64 +89,79 @@ After selecting it, we are brought to the following screen, with a few options w
 
 So at the end, things should look something like this (though the green bars at the bottom will be different):
 
----
+<br>
 <p align="center">
 <img src="https://i.imgur.com/l5J41Sy.png" width="75%">
 </p>
+<br>
 
 Now, when we click "LAUNCH INSTANCE", the window will change and say "LAUNCHING":
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/wdm4KGy.png" width="75%">
 </p>
+<br>
 
 After a minute or so, it will bring us to a refreshed project page that shows the stages occurring as that instance is built and deployed, e.g.:
 
----
+<br>
 <p align="center">
 <img src="https://i.imgur.com/30syO8l.png" width="75%">
 </p>
+<br>
 
 This typically takes probably 5-10 minutes. When it is done, its status will say "Active" with a green light: 
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/fDEpbc1.png" width="75%">
 </p>
+<br>
 
 # Accessing our instances
 We have at least 2 ways we can access our new computing environment. One way is through a web-browser, another is through a Unix-like terminal. Both need the unique IP address that has been assigned to our instance, so we should copy that to our clipboard:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/ghwe5eB.png" width="75%">
 </p>
+<br>
 
 The examples below will use this one, but you should use your IP, of course 🙂
 
 ## Accessing our instance through a web-browser
 One way we can access our computers is through a web-browser. The address is our IP followed by `:8000/lab`, e.g., pasting my IP into my browser and adding that:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/S7NzPjK.png" width="75%">
 </p>
+<br>
 
 Hitting enter will bring us to a password entry box:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/AgDqTwT.png" width="75%">
 </p>
+<br>
 
 While we'll tell you while together, or write me on slack for it. But after entering the password, we'll have a screen like this:
 
----
+<br>
 <p align="center">
 <img src="https://i.imgur.com/lth5jiE.png" width="75%">
 </p>
+<br>
 
 And we can access our Unix-like command line environment by clicking the "Terminal" icon on the bottom:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/7yLQnmh.png" width="75%">
 </p>
+<br>
 
 ## Accessing our instance through `ssh`
 The other way we can easily access our instance is through `ssh` if we have a [Unix-like environment setup](https://astrobiomike.github.io/unix/getting_unix_env) on our local computers. If you don't, and would like help with this, definitely reach out on slack 🙂
@@ -145,22 +174,27 @@ ssh astrobio@129.114.17.243
 
 The first time connecting to this IP, we might get asked if we want to continue like this: 
 
----
+<br>
 <p align="center">
 <img src="https://i.imgur.com/qzdQe3A.png" width="75%">
 </p>
+<br>
 
 Typing "yes" and hitting enter will bring us to the password entry:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/eNmKCHi.png" width="75%">
 </p>
+<br>
 
 And then entering the password we will tell you when we're together (or write me on Slack for it), finishes connecting us:
 
+<br>
 <p align="center">
 <img src="https://i.imgur.com/jI4TOv6.png" width="75%">
 </p>
+<br>
 
 And we're ready to rock 🙂
 

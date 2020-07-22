@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**Presented material**](presented-material)
 * [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers)
+* [**Getting our pre-built databases**](getting-our-pre-built-databases)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

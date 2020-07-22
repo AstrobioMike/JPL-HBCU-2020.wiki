@@ -1,1 +1,1 @@
-[**Home**](home) -- [**Presented material**](presented-material) -- [**Recommended reading**](recommended-reading) -- [**Citing cloud provider**](citing-cloud-provider)
+[**Home**](home) -- [**Presented material**](presented-material) -- [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers) -- [**Recommended reading**](recommended-reading) -- [**Citing cloud provider**](citing-cloud-provider)

@@ -5,6 +5,14 @@ After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) a
 
 > Here we will cover how to start up a computer (called an "instance"), how to access it, and how to manage our resources. 
 
+# Page Contents
+* [**Signing into JetStream**](Managing-and-accessing-our-cloud-computers#signing-into-jetstream)
+* [**Creating a "Project"**](Managing-and-accessing-our-cloud-computers#creating-a-project)
+* [**Starting up a computer ("instance")**](Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance)
+* [**Accessing our instances**](Managing-and-accessing-our-cloud-computers#accessing-our-instances)
+  * [**Accessing our instance through a web-browser**](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-a-web-browser)
+  * [**Accessing our instance through `ssh`**](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-ssh)
+
 # Signing into JetStream
 We manage our resources through [Jetstream](https://use.jetstream-cloud.org/application/dashboard). So first we need to go [there]([Jetstream](https://use.jetstream-cloud.org/application/dashboard)), and sign in with our XSEDE user information by using the "Login with XSEDE" icon at the top-right:
 
@@ -30,7 +38,7 @@ This option should be on "XSEDE", and after clicking continue, we can enter our 
 </p>
 <br>
 
-# Creating a "project"
+# Creating a "Project"
 Starting up and handling our computers happens in the "Projects" tab at the top. After clicking that tab, you will see a screen like this (though with no projects at first):
 
 <br>
@@ -124,7 +132,7 @@ We have at least 2 ways we can access our new computing environment. One way is 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/ghwe5eB.png" width="25%">
+<img src="https://i.imgur.com/ghwe5eB.png" width="35%">
 </p>
 <br>
 
@@ -135,7 +143,7 @@ One way we can access our computers is through a web-browser. The address is our
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/S7NzPjK.png" width="25%">
+<img src="https://i.imgur.com/S7NzPjK.png" width="35%">
 </p>
 <br>
 
@@ -143,7 +151,7 @@ Hitting enter will bring us to a password entry box:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/AgDqTwT.png" width="25%">
+<img src="https://i.imgur.com/AgDqTwT.png" width="35%">
 </p>
 <br>
 

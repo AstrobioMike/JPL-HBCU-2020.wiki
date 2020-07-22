@@ -5,13 +5,19 @@ After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) a
 
 > Here we will cover how to start up a computer (called an "instance"), how to access it, and how to manage our resources. 
 
-# Page Contents
-* [**Signing into JetStream**](Managing-and-accessing-our-cloud-computers#signing-into-jetstream)
-* [**Creating a "Project"**](Managing-and-accessing-our-cloud-computers#creating-a-project)
-* [**Starting up a computer ("instance")**](Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance)
-* [**Accessing our instances**](Managing-and-accessing-our-cloud-computers#accessing-our-instances)
-  * [**Accessing our instance through a web-browser**](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-a-web-browser)
-  * [**Accessing our instance through `ssh`**](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-ssh)
+---
+
+### Page Contents
+* [Signing into JetStream](Managing-and-accessing-our-cloud-computers#signing-into-jetstream)
+* [Creating a "Project"](Managing-and-accessing-our-cloud-computers#creating-a-project)
+* [Starting up a computer ("instance")](Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance)
+* [Accessing our instances](Managing-and-accessing-our-cloud-computers#accessing-our-instances)
+  * [Accessing our instance through a web-browser](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-a-web-browser)
+  * [Accessing our instance through `ssh`](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-ssh)
+* [A note on resources and "shelving" our instances](Managing-and-accessing-our-cloud-computers#a-note-on-resources-and-shelving-our-instances)
+* [Adding additional storage](Managing-and-accessing-our-cloud-computers#adding-additional-storage)
+
+---
 
 # Signing into JetStream
 We manage our resources through [Jetstream](https://use.jetstream-cloud.org/application/dashboard). So first we need to go [there]([Jetstream](https://use.jetstream-cloud.org/application/dashboard)), and sign in with our XSEDE user information by using the "Login with XSEDE" icon at the top-right:
@@ -207,3 +213,7 @@ And then entering the password we will tell you when we're together (or write me
 And we're ready to rock 🙂
 
 # A note on resources and "shelving" our instances
+In progress...
+
+# Adding additional storage
+In progress...

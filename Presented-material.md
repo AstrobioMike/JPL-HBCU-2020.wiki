@@ -1,5 +1,6 @@
 ### Monday, 20 July
-* Ran – Introduction to the Internship Program ([PDF](https://ndownloader.figshare.com/files/24046874))
+* Parag – Introduction and overview ([powerpoint](https://ndownloader.figshare.com/files/24054614))
+* Ran – Introduction to the internship program ([PDF](https://ndownloader.figshare.com/files/24046874))
 * Mike – Perspective on folks coming from the other side of things ([biologists trying to learn bioinformatics](https://astrobiomike.github.io/about/))
 
 ---

@@ -3,7 +3,7 @@ We are using computational resources provided by an organization known as [XSEDE
 
 After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) and sent me your username, I added you to our allocation which was awarded for this internship program (the documents for that proposal are stored [here](https://github.com/AstrobioMike/JPL-HBCU-2020/tree/master/jetstream-xsede-proposal) if wanted for a future example).
 
-> Here we will cover how to start up a computer (called an "instance"), how to access it, and how to manage our resources. 
+Here we will cover how to start up a computer (called an "instance"), how to access it, and how to manage our resources. 
 
 ---
 

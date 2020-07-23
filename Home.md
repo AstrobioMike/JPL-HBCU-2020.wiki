@@ -1,8 +1,8 @@
 # Welcome to the JPL-HBCU-2020 wiki!
 
 <br>
-<p align="right">
-<img src="https://github.com/AstrobioMike/JPL-HBCU-2020/blob/master/images/nasa-jpl-logo.jpg" width="40%">
+<p align="center">
+<img src="https://github.com/AstrobioMike/JPL-HBCU-2020/blob/master/images/nasa-jpl-logo.jpg" width="50%">
 </p>
 <br>
 

@@ -14,6 +14,7 @@ The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship pro
 
 * [Presented material](presented-material)
 * [Managing and accessing our cloud computers](managing-and-accessing-our-cloud-computers)
-* [Getting our pre-built databases](getting-our-pre-built-databases)
+* [Getting our pre-built reference databases](getting-our-pre-built-databases)
+  * [Building our reference databases](Building-the-reference-databases)
 * [Recommended reading](recommended-reading)
 * [Citing cloud provider](citing-cloud-provider)

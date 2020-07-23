@@ -233,6 +233,9 @@ From our project page, we can see on the right which provider we are on (Jetstre
 
 In the creation window, we want to give it a name, setting it to 250 GB should be good for the work we are going to do, and then choose the provider our active instance is on:
 
+> **NOTE FOR TODAY (THURSDAY 23-July)**  
+I found out this morning I couldn't increase our volume limit until we all signed in, so we are going to do this with 100 GB for the moment, and ignore the parts that say 250 GB 🙂 
+
 <br>
 <p align="center">
 <img src="https://i.imgur.com/pBgmCy1.png" width="70%">

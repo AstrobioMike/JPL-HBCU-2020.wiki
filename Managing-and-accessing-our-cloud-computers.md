@@ -14,8 +14,8 @@ After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) a
 * [Accessing our instances](Managing-and-accessing-our-cloud-computers#accessing-our-instances)
   * [Accessing our instance through a web-browser](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-a-web-browser)
   * [Accessing our instance through `ssh`](Managing-and-accessing-our-cloud-computers#accessing-our-instance-through-ssh)
-* [A note on resources and "shelving" our instances](Managing-and-accessing-our-cloud-computers#a-note-on-resources-and-shelving-our-instances)
 * [Adding additional storage](Managing-and-accessing-our-cloud-computers#adding-additional-storage)
+* [A note on resources and "shelving" our instances](Managing-and-accessing-our-cloud-computers#a-note-on-resources-and-shelving-our-instances)
 
 ---
 
@@ -212,8 +212,139 @@ And then entering the password we will tell you when we're together (or write me
 
 And we're ready to rock 🙂
 
-# A note on resources and "shelving" our instances
-In progress...
-
 # Adding additional storage
-In progress...
+We can attach a [volume](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/32899113/Volumes), a virtual external harddrive, to our instance to give us more storage, and to be something we can take from one instance and put on another if we wanted. Since we are going to be working with large databases, it's a good idea if we create a volume and attach it to our new instance. A volume can only be attached to an instance that is on the same "Provider", though, so we need to note which one our instance is on.
+
+From our project page, we can see on the right which provider we are on (Jetstream - TACC in the image below), and we now want to click on "NEW" and then "Volume":
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/3cvpsKa.png" width="75%">
+</p>
+<br>
+
+In the creation window, we want to give it a name, setting it to 250 GB should be good for the work we are going to do, and then choose the provider our active instance is on:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/pBgmCy1.png" width="60%">
+</p>
+<br>
+
+Then we can click "CREATE VOLUME", and on our project page it should say Status Unattached with a green light in a few seconds:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/qnH0nz1.png" width="75%">
+</p>
+<br>
+
+Now we just need to attach it to our instance. Clicking on the name of the volume will bring us to this page:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/UjGZXBO.png" width="75%">
+</p>
+<br>
+
+And clicking attach on the right side should bring up a menu that let's us select our instance (so long as the instance is running and on the same provider as the volume):
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/PKzXvjV.png" width="60%">
+</p>
+<br>
+
+Now clicking "ATTACH VOLUME TO INSTANCE" will bring us back to the volume, which after a few seconds will say it is attached to our instance:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/vAEZL4g.png" width="30%">
+</p>
+<br>
+
+We can see our new volume in the root directory of our instance if we run `ls /`, it will be added as something like `vol_a`, `vol_b`, or `vol_c`, e.g. on my instance it was attached as `vol_b`:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/EkhMPXm.png" width="70%">
+</p>
+<br>
+
+Another way we can check is with the `df` command, which gives us information about storage on our system:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/eGC80HC.png" width="50%">
+</p>
+<br>
+
+And we can see in that list, the highest one is at size 246 GB, which is mounted at `/vol_b`.
+
+We can now put things in this location, like our reference databases, and then if we need or want to work on a different instance, we can detach the volume from this one and move it to another (so long as it's on the same provider).
+
+There is some more information on volumes in Jetstream available [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/32899113/Volumes). 
+
+# A note on resources and "shelving" our instances
+We have been awarded a limited amount of resources for this project. On Jetstream, if an instance's status is "Active":
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/NWOIRuu.png" width="75%">
+</p>
+<br>
+
+That means it is using up resources. And the larger the instance (number of CPUs/RAM), the more resources it uses up per hour. This is of course fine and expected while we are doing work (actively or if we are leaving a process running overnight or while we're away). But if we know we aren't going to be using the instance for maybe a day or longer, and we aren't running any processes, it is a good idea to "shelve" it to save on our resources. This will preserve everything about the instance (except the IP), but just not use any resources until we want to reactivate it. At that point, if we get a new IP, we just use the new one to access the same instance as before. 
+
+To shelve an instance, we want to click on it's name to go to it's page:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/g6tRdfI.png" width="75%">
+</p>
+<br>
+
+Click "Shelve" on the right side:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/FoXaxvq.png" width="60%">
+</p>
+<br>
+
+And then click "YES, SHELVE THIS INSTANCE", and the activity will switch to shelving, and after 5 or so minutes to "Shelved_offloaded":
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/CH67OEd.png" width="30%">
+</p>
+<br>
+
+In this state it's not using any resources.
+
+To bring it back online, we just need to click "Unshelve" on the right:
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/EC7Tsop.png" width="75%">
+</p>
+<br>
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/GYArZFt.png" width="60%">
+</p>
+<br>
+
+After clicking "YES, UNSHELVE THIS INSTANCE", our status changes to "Unshelving":
+
+<br>
+<p align="center">
+<img src="https://i.imgur.com/IU2yuOT.png" width="35%">
+</p>
+<br>
+
+And after about 5 minutes or so our computer is ready to go again, we just need to use the new IP address to access it the same way as [above](Managing-and-accessing-our-cloud-computers#accessing-our-instances).
+
+> **Note on shelving**  
+Please try to be conscientious about our resource usage. We may need to launch some larger instances as the project moves on, and it will help ensure we have all the resources we need for the duration of the project if we do our best to make sure we aren't leaving instances in an active state when they aren't being utilized 🙂

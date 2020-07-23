@@ -5,13 +5,13 @@
 ---
 
 ### Tuesday, 21 July
-* Ran – DNA Sequencing in Microbial Ecology ([pdf](https://ndownloader.figshare.com/files/24021116))
+* Ran – DNA Sequencing in Microbial Ecology ([PDF](https://ndownloader.figshare.com/files/24021116))
 
 ---
 
 ### Wednesday, 22 July
 * Ran – Introduction to our project ([PDF](https://ndownloader.figshare.com/files/24046877))
-* Mike – Overview of amplicon sequencing and metagenomics ([keynote](https://ndownloader.figshare.com/files/24021752); [pdf](https://ndownloader.figshare.com/files/24021749))
+* Mike – Overview of amplicon sequencing and metagenomics ([keynote](https://ndownloader.figshare.com/files/24021752); [PDF](https://ndownloader.figshare.com/files/24021749))
 
 ---
 

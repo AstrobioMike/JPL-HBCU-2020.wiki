@@ -9,3 +9,6 @@
 
 ### Wednesday, 22 July
 * Mike – Overview of amplicon sequencing and metagenomics ([keynote](https://ndownloader.figshare.com/files/24021752); [pdf](https://ndownloader.figshare.com/files/24021749))
+
+### Thursday, 23 July
+* Mike – [Managing and accessing our cloud computers](managing-and-accessing-our-cloud-computers)

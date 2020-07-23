@@ -24,7 +24,7 @@ We manage our resources through [Jetstream](https://use.jetstream-cloud.org/appl
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/Dp6hegd.png" width="75%">
+<img src="https://i.imgur.com/Dp6hegd.png" width="85%">
 </p>
 <br>
 
@@ -32,7 +32,7 @@ Which brings us to:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/GDmsvyC.png" width="60%">
+<img src="https://i.imgur.com/GDmsvyC.png" width="70%">
 </p>
 <br>
 
@@ -40,7 +40,7 @@ This option should be on "XSEDE", and after clicking continue, we can enter our 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/a06yMuy.png" width="75%">
+<img src="https://i.imgur.com/a06yMuy.png" width="85%">
 </p>
 <br>
 
@@ -49,7 +49,7 @@ Starting up and handling our computers happens in the "Projects" tab at the top.
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/qDFp2Vh.png" width="75%">
+<img src="https://i.imgur.com/qDFp2Vh.png" width="85%">
 </p>
 <br>
 
@@ -57,7 +57,7 @@ Click on "CREATE NEW PROJECT", name it whatever you'd like, and optionally add a
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/LZJfQZ5.png" width="50%">
+<img src="https://i.imgur.com/LZJfQZ5.png" width="60%">
 </p>
 <br>
 
@@ -65,7 +65,7 @@ Once that is done, click the project to enter it:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/ZXTpcLL.png" width="75%">
+<img src="https://i.imgur.com/ZXTpcLL.png" width="85%">
 </p>
 <br>
 
@@ -74,7 +74,7 @@ Now we are ready to launch a computer ("instance")! We first want to click on "N
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/nexS6GP.png" width="25%">
+<img src="https://i.imgur.com/nexS6GP.png" width="35%">
 </p>
 <br>
 
@@ -82,7 +82,7 @@ Now we need to select an "image" to use for our "instance". This is just the typ
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/m6ndANn.png" width="60%">
+<img src="https://i.imgur.com/m6ndANn.png" width="70%">
 </p>
 <br>
 
@@ -90,7 +90,7 @@ Then it will either be at the top already, or we can find it by beginning to typ
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/fVdcanF.png" width="60%">
+<img src="https://i.imgur.com/fVdcanF.png" width="70%">
 </p>
 <br>
 
@@ -105,7 +105,7 @@ So at the end, things should look something like this (though the green bars at 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/l5J41Sy.png" width="60%">
+<img src="https://i.imgur.com/l5J41Sy.png" width="70%">
 </p>
 <br>
 
@@ -113,7 +113,7 @@ Now, when we click "LAUNCH INSTANCE", the window will change and say "LAUNCHING"
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/wdm4KGy.png" width="25%">
+<img src="https://i.imgur.com/wdm4KGy.png" width="35%">
 </p>
 <br>
 
@@ -121,7 +121,7 @@ After a minute or so, it will bring us to a refreshed project page that shows th
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/30syO8l.png" width="75%">
+<img src="https://i.imgur.com/30syO8l.png" width="85%">
 </p>
 <br>
 
@@ -129,7 +129,7 @@ This typically takes probably 5-10 minutes. When it is done, its status will say
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/fDEpbc1.png" width="75%">
+<img src="https://i.imgur.com/fDEpbc1.png" width="85%">
 </p>
 <br>
 
@@ -138,7 +138,7 @@ We have at least 2 ways we can access our new computing environment. One way is 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/ghwe5eB.png" width="35%">
+<img src="https://i.imgur.com/ghwe5eB.png" width="45%">
 </p>
 <br>
 
@@ -149,7 +149,7 @@ One way we can access our computers is through a web-browser. The address is our
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/S7NzPjK.png" width="35%">
+<img src="https://i.imgur.com/S7NzPjK.png" width="45%">
 </p>
 <br>
 
@@ -157,7 +157,7 @@ Hitting enter will bring us to a password entry box:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/AgDqTwT.png" width="35%">
+<img src="https://i.imgur.com/AgDqTwT.png" width="45%">
 </p>
 <br>
 
@@ -165,7 +165,7 @@ Which we'll tell you while together, or write me on slack for it. But after ente
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/lth5jiE.png" width="75%">
+<img src="https://i.imgur.com/lth5jiE.png" width="85%">
 </p>
 <br>
 
@@ -173,7 +173,7 @@ And we can access our Unix-like command line environment by clicking the "Termin
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/7yLQnmh.png" width="75%">
+<img src="https://i.imgur.com/7yLQnmh.png" width="85%">
 </p>
 <br>
 
@@ -190,7 +190,7 @@ The first time connecting to this IP, we might get asked if we want to continue 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/qzdQe3A.png" width="75%">
+<img src="https://i.imgur.com/qzdQe3A.png" width="85%">
 </p>
 <br>
 
@@ -198,7 +198,7 @@ Typing "yes" and hitting enter will bring us to the password entry:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/eNmKCHi.png" width="75%">
+<img src="https://i.imgur.com/eNmKCHi.png" width="85%">
 </p>
 <br>
 
@@ -206,7 +206,7 @@ And then entering the password we will tell you when we're together (or write me
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/jI4TOv6.png" width="75%">
+<img src="https://i.imgur.com/jI4TOv6.png" width="85%">
 </p>
 <br>
 
@@ -219,7 +219,7 @@ From our project page, we can see on the right which provider we are on (Jetstre
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/3cvpsKa.png" width="75%">
+<img src="https://i.imgur.com/3cvpsKa.png" width="85%">
 </p>
 <br>
 
@@ -227,7 +227,7 @@ In the creation window, we want to give it a name, setting it to 250 GB should b
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/pBgmCy1.png" width="60%">
+<img src="https://i.imgur.com/pBgmCy1.png" width="70%">
 </p>
 <br>
 
@@ -235,7 +235,7 @@ Then we can click "CREATE VOLUME", and on our project page it should say Status 
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/qnH0nz1.png" width="75%">
+<img src="https://i.imgur.com/qnH0nz1.png" width="85%">
 </p>
 <br>
 
@@ -243,7 +243,7 @@ Now we just need to attach it to our instance. Clicking on the name of the volum
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/UjGZXBO.png" width="75%">
+<img src="https://i.imgur.com/UjGZXBO.png" width="85%">
 </p>
 <br>
 
@@ -251,7 +251,7 @@ And clicking attach on the right side should bring up a menu that let's us selec
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/PKzXvjV.png" width="60%">
+<img src="https://i.imgur.com/PKzXvjV.png" width="70%">
 </p>
 <br>
 
@@ -259,7 +259,7 @@ Now clicking "ATTACH VOLUME TO INSTANCE" will bring us back to the volume, which
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/vAEZL4g.png" width="30%">
+<img src="https://i.imgur.com/vAEZL4g.png" width="40%">
 </p>
 <br>
 
@@ -267,7 +267,7 @@ We can see our new volume in the root directory of our instance if we run `ls /`
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/EkhMPXm.png" width="70%">
+<img src="https://i.imgur.com/EkhMPXm.png" width="80%">
 </p>
 <br>
 
@@ -275,7 +275,7 @@ Another way we can check is with the `df` command, which gives us information ab
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/eGC80HC.png" width="50%">
+<img src="https://i.imgur.com/eGC80HC.png" width="60%">
 </p>
 <br>
 
@@ -290,7 +290,7 @@ We have been awarded a limited amount of resources for this project. On Jetstrea
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/NWOIRuu.png" width="75%">
+<img src="https://i.imgur.com/NWOIRuu.png" width="85%">
 </p>
 <br>
 
@@ -300,7 +300,7 @@ To shelve an instance, we want to click on it's name to go to it's page:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/g6tRdfI.png" width="75%">
+<img src="https://i.imgur.com/g6tRdfI.png" width="85%">
 </p>
 <br>
 
@@ -308,7 +308,7 @@ Click "Shelve" on the right side:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/FoXaxvq.png" width="60%">
+<img src="https://i.imgur.com/FoXaxvq.png" width="70%">
 </p>
 <br>
 
@@ -316,7 +316,7 @@ And then click "YES, SHELVE THIS INSTANCE", and the activity will switch to shel
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/CH67OEd.png" width="30%">
+<img src="https://i.imgur.com/CH67OEd.png" width="40%">
 </p>
 <br>
 
@@ -326,13 +326,13 @@ To bring it back online, we just need to click "Unshelve" on the right:
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/EC7Tsop.png" width="75%">
+<img src="https://i.imgur.com/EC7Tsop.png" width="85%">
 </p>
 <br>
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/GYArZFt.png" width="60%">
+<img src="https://i.imgur.com/GYArZFt.png" width="70%">
 </p>
 <br>
 
@@ -340,7 +340,7 @@ After clicking "YES, UNSHELVE THIS INSTANCE", our status changes to "Unshelving"
 
 <br>
 <p align="center">
-<img src="https://i.imgur.com/IU2yuOT.png" width="35%">
+<img src="https://i.imgur.com/IU2yuOT.png" width="45%">
 </p>
 <br>
 

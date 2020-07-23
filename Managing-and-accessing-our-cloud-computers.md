@@ -44,6 +44,8 @@ This option should be on "XSEDE", and after clicking continue, we can enter our 
 </p>
 <br>
 
+---
+
 # Creating a "Project"
 Starting up and handling our computers happens in the "Projects" tab at the top. After clicking that tab, you will see a screen like this (though with no projects at first):
 
@@ -68,6 +70,8 @@ Once that is done, click the project to enter it:
 <img src="https://i.imgur.com/ZXTpcLL.png" width="85%">
 </p>
 <br>
+
+---
 
 # Starting up a computer ("instance")
 Now we are ready to launch a computer ("instance")! We first want to click on "NEW", then "Instance":
@@ -132,6 +136,8 @@ This typically takes probably 5-10 minutes. When it is done, its status will say
 <img src="https://i.imgur.com/fDEpbc1.png" width="85%">
 </p>
 <br>
+
+---
 
 # Accessing our instances
 We have at least 2 ways we can access our new computing environment. One way is through a web-browser, another is through a Unix-like terminal. Both need the unique IP address that has been assigned to our instance, so we should copy that to our clipboard:
@@ -212,6 +218,8 @@ And then entering the password we will tell you when we're together (or write me
 
 And we're ready to rock 🙂
 
+---
+
 # Adding additional storage
 We can attach a [volume](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/32899113/Volumes), a virtual external harddrive, to our instance to give us more storage, and to be something we can take from one instance and put on another if we wanted. Since we are going to be working with large databases, it's a good idea if we create a volume and attach it to our new instance. A volume can only be attached to an instance that is on the same "Provider", though, so we need to note which one our instance is on.
 
@@ -284,6 +292,8 @@ And we can see in that list, the highest one is at size 246 GB, which is mounted
 We can now put things in this location, like our reference databases, and then if we need or want to work on a different instance, we can detach the volume from this one and move it to another (so long as it's on the same provider).
 
 There is some more information on volumes in Jetstream available [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/32899113/Volumes). 
+
+---
 
 # A note on resources and "shelving" our instances
 We have been awarded a limited amount of resources for this project. On Jetstream, if an instance's status is "Active":

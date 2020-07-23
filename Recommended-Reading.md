@@ -18,7 +18,7 @@
 [An evaluation of the accuracy and speed of metagenome analysis tools](https://www.nature.com/articles/srep19233), Lindgreen et al. 2016  
 [PDF download](https://www.nature.com/articles/srep19233.pdf)  
 
-[Evaluation of metagenomics sequence classification methods using *in silico* and *in vitro* simulated communities](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0788-5), Peabody et al. 2015  
+[Evaluation of shotgun metagenomics sequence classification methods using *in silico* and *in vitro* simulated communities](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0788-5), Peabody et al. 2015  
 [PDF download](https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-015-0788-5)  
 
 

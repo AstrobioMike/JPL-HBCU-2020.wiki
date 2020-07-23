@@ -14,7 +14,7 @@ You only need to take the one your group is working on, unless you want to play 
 This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/kraken2-bracken-standard-build). It is ~35 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-scp astrobio@149.165.156.214:/vol_b/kraken2-standard-db.tar.gz .
+scp astrobio@149.165.170.83:/vol_b/kraken2-standard-db.tar.gz .
 ```
 
 And we can unpack it with:
@@ -27,7 +27,7 @@ tar -xzvf kraken2-standard-db.tar.gz
 This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/ganon-standard-build). It is ~61 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-scp astrobio@149.165.156.214:/vol_b/ganon-db.tar.gz .
+scp astrobio@149.165.170.83:/vol_b/ganon-db.tar.gz .
 ```
 
 And we can unpack it with:
@@ -40,7 +40,7 @@ tar -xzvf ganon-db.tar.gz
 This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/centrifuge-build). It is XX GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-# scp astrobio@149.165.156.214:/vol_b/centrifuge-db.tar.gz .
+# scp astrobio@149.165.170.83:/vol_b/centrifuge-db.tar.gz .
 ```
 
 And we can unpack it with:

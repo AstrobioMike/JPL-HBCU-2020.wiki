@@ -20,7 +20,7 @@ Here we will cover how to start up a computer (called an "instance"), how to acc
 ---
 
 # Signing into JetStream
-We manage our resources through [Jetstream](https://use.jetstream-cloud.org/application/dashboard). So first we need to go [there]([Jetstream](https://use.jetstream-cloud.org/application/dashboard)), and sign in with our XSEDE user information by using the "Login with XSEDE" icon at the top-right:
+We manage our resources through [Jetstream](https://use.jetstream-cloud.org/). So first we need to go [there]([Jetstream](https://use.jetstream-cloud.org/application/dashboard)), and sign in with our XSEDE user information by using the "Login with XSEDE" icon at the top-right:
 
 <br>
 <p align="center">

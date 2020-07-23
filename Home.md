@@ -1,7 +1,9 @@
 # Welcome to the JPL-HBCU-2020 wiki!
 
-<img align="center" src="https://github.com/AstrobioMike/JPL-HBCU-2020/blob/master/images/nasa-jpl-logo.jpg" width="50%">
 <br>
+<p align="right">
+<img src="https://github.com/AstrobioMike/JPL-HBCU-2020/blob/master/images/nasa-jpl-logo.jpg" width="40%">
+</p>
 <br>
 
 The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship program. For our project, we are comparing different metagenomic, read-based, taxonomic classification tools. This wiki will be updated throughout the project and then remain here afterwards 🙂 

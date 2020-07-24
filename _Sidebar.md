@@ -1,6 +1,7 @@
 * [**Home**](home)
 * [**Presented material**](presented-material)
 * [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers)
+* [**Installing our tools**](installing-our-tools)
 * [**Getting our pre-built databases**](getting-our-pre-built-reference-databases)
   * [**Building our reference databases**](Building-the-reference-databases)
 * [**Recommended reading**](recommended-reading)

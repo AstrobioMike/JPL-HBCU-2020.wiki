@@ -11,7 +11,7 @@ cd /vol_b/
 You only need to take the one your group is working on, unless you want to play with more 🙂
 
 ## Kraken2/Bracken
-This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/kraken2-bracken-standard-build). It is ~35 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~35 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp astrobio@149.165.170.83:/vol_b/kraken2-standard-db.tar.gz .
@@ -24,7 +24,7 @@ tar -xzvf kraken2-standard-db.tar.gz
 ```
 
 ## Ganon
-This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/ganon-standard-build). It is ~61 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#ganon). It is ~61 GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp astrobio@149.165.170.83:/vol_b/ganon-db.tar.gz .
@@ -37,14 +37,14 @@ tar -xzvf ganon-db.tar.gz
 ```
 
 ## Centrifuge
-This one was assembled as detailed [here](https://hackmd.io/@astrobiomike/centrifuge-build). It is XX GB compressed and XX GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was attempted to be assembled as detailed [here](Building-the-reference-databases#centrifuge), but it failed as noted and haven't been able to iron it out yet. This instead uses their pre-built version from the right side of their page [here](http://www.ccb.jhu.edu/software/centrifuge/). It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-# scp astrobio@149.165.170.83:/vol_b/centrifuge-db.tar.gz .
+scp astrobio@149.165.170.83:/vol_b/centrifuge-db.tar.gz .
 ```
 
 And we can unpack it with:
 
 ```bash
-# tar -xzvf centrifuge-db.tar.gz
+tar -xzvf centrifuge-db.tar.gz
 ```

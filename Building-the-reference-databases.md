@@ -109,7 +109,6 @@ curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
 curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 ```
 
-### ganon
 This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/pirovc/ganon#ganon--) and help menu (`ganon -h`, `ganon classify -h`), and be sure the files we are pointing to are where we think they are relative to us 🙂
 
 ```bash
@@ -189,7 +188,6 @@ curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
 curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 ```
 
-### centrifuge
 This is just an example. Parameters and settings are not special here. Consult their [documentation](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml#wrapper) and help menu (`centrifuge -h`), and be sure the files we are pointing to are where we think they are 🙂
 
 ```bash

@@ -124,7 +124,7 @@ ganon report --db-prefix ganon-complete-genomes-arc-bac-human-viral \
 ---
 
 # [Centrifuge](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml)
-Built on 22-July-2020. I had to do it on a server with more RAM than our instances can provide.
+Build attempt tried on 22-July-2020. I had to do it on a server with more RAM than our instances can provide. But for now this is failing for me (`Error: Encountered exception: 'No more suffixes'` after ~24 hours). Going to have to use their pre-built one (from the right side of [this page](http://www.ccb.jhu.edu/software/centrifuge/)), which still includes RefSeq bacteria, archaea, viruses, and human genomes, but is older.
 
 ## Creating conda environment
 
@@ -166,10 +166,12 @@ centrifuge-build -p 50 --conversion-table seqid2taxid.map \
                  input-sequences.fna centrifuge
 ```
 
+This failed after ~24 hours with `Error: Encountered exception: 'No more suffixes'`. Unable to solve or track down currently. As noted [above](Building-the-reference-databases#centrifuge), instead using their pre-built one.
+
 ### Removing unneeded files
 
 ```bash
-rm -rf input-sequences.fna library/
+# rm -rf input-sequences.fna library/
 ```
 
 ## Example run

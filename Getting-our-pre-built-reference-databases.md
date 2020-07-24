@@ -97,7 +97,7 @@ curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/pirovc/ganon#ganon--) and help menu (`ganon -h`, `ganon classify -h`) while figuring out how you want to run things 🙂
 
 ```bash
-ganon classify --db-prefix ganon-complete-genomes-arc-bac-human-viral \
+ganon classify --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
                --paired-reads sample-1-R1.fq.gz sample-1-R2.fq.gz\
                -t 6 -o sample-1-ganon-out
 ```
@@ -105,7 +105,7 @@ ganon classify --db-prefix ganon-complete-genomes-arc-bac-human-viral \
 Can filter/modify report with the `ganon report` command, here's one example:
 
 ```bash
-ganon report --db-prefix ganon-complete-genomes-arc-bac-human-viral \
+ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
              --rep-file sample-1-ganon-out.rep \
              --min-matches-perc 50 --ranks species \
              --output-report sample-1-ganon-out-min-match-50-species.tre

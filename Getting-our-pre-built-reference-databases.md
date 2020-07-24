@@ -102,7 +102,7 @@ ganon classify --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
                -t 6 -o sample-1-ganon-out
 ```
 
-Can filter/modify report with the `ganon report` command, here's one example:
+We can filter/modify the output from that with the `ganon report` command, here's one example:
 
 ```bash
 ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \

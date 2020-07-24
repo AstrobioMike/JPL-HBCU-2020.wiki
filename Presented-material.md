@@ -22,4 +22,4 @@
 ---
 
 ### Friday, 24 July
-* [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)
+* Mike – [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)

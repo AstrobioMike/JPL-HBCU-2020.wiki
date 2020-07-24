@@ -7,12 +7,16 @@ The databases can sometimes take while to build, so we built them beforehand (co
   * [Ganon](Getting-our-pre-built-reference-databases#ganon)
   * [Centrifuge](Getting-our-pre-built-reference-databases#centrifuge)
 
+---
+
 # Finding our additional storage drive location
 As detailed a little bit more [here](Managing-and-accessing-our-cloud-computers#adding-additional-storage), after adding our additional storage, if we run `ls /` we should see our additional drive listed as something like `vol_a`, `vol_b`, or `vol_c`. We want to be in that location when running the copying commands below, e.g.:
 
 ```bash
 cd /vol_b/
 ```
+
+---
 
 # Copying over and unpacking the databases
 You only need to take the one your group is working on, unless you want to play with more 🙂
@@ -55,6 +59,11 @@ Same deal, this is just an example. Parameters and settings are not special here
 bracken -r 150 -d kraken2-standard-db/ -i sample-1-kraken2-report.txt \
         -o sample-1-bracken-out.tsv
 ```
+
+<br>
+
+> **NOTE**  
+Depending on how things are being evaluated, we may or may not need/want the `bracken` step. If the goal is to track what each individual read was assigned to, that might be better done with just the `kraken2` output. If the goal is to compare expected relative abundances of taxa, that would be better done with the `bracken` output. 
 
 ---
 

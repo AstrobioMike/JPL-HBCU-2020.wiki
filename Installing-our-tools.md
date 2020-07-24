@@ -14,7 +14,7 @@ Then we can enter the environment with:
 conda activate kraken2
 ```
 
-And exit it with:
+And exit it when we want with:
 
 ```bash
 conda deactivate
@@ -34,7 +34,7 @@ Then we can enter the environment with:
 conda activate ganon
 ```
 
-And exit it with:
+And exit it when we want with:
 
 ```bash
 conda deactivate
@@ -54,7 +54,7 @@ Then we can enter the environment with:
 conda activate centrifuge
 ```
 
-And exit it with:
+And exit it when we want with:
 
 ```bash
 conda deactivate

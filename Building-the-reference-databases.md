@@ -166,7 +166,7 @@ centrifuge-build -p 50 --conversion-table seqid2taxid.map \
                  input-sequences.fna centrifuge
 ```
 
-This failed after ~24 hours with `Error: Encountered exception: 'No more suffixes'`. Unable to solve or track down currently. As noted [above](Building-the-reference-databases#centrifuge), instead using their pre-built one.
+This failed after ~24 hours with `Error: Encountered exception: 'No more suffixes'`. Unable to solve or track down currently. As noted [above](Building-the-reference-databases#centrifuge), instead using their pre-built one for now.
 
 ### Removing unneeded files
 

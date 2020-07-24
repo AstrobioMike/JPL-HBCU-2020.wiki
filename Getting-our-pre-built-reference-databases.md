@@ -133,7 +133,6 @@ curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
 curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 ```
 
-### centrifuge
 This is just an example. Parameters and settings are not special here. Consult their [documentation](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml#wrapper) and help menu (`centrifuge -h`) while figuring out how you want to run things 🙂 
 
 ```bash

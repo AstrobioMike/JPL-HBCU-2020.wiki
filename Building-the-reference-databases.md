@@ -6,7 +6,7 @@ This page holds the code that was used to build each of our databases.
 * [Centrifuge](Building-the-reference-databases#centrifuge)
 
 # [Kraken2](https://github.com/DerrickWood/kraken2/wiki/Manual)/[Bracken](https://github.com/jenniferlu717/Bracken#bracken-253-abundance-estimation)
-This was built on 20-July-2020. It took about 6 hours to set up as run below. (Initially built on S1.Xxlarge instance.)
+This was built on 20-July-2020. (Initially built on S1.Xxlarge instance.)
 
 ## Creating conda environment
 
@@ -71,7 +71,7 @@ bracken -r 150 -d kraken2-standard-db/ -i sample-1-kraken2-report.txt \
 ---
 
 # [Ganon](https://github.com/pirovc/ganon#ganon--)
-Built on 20-July-2020. Took about 5 hours as run below. (Initially built on S1.Xxlarge instance.)
+Built on 20-July-2020. (Initially built on S1.Xxlarge instance.)
 
 ## Creating conda environment
 
@@ -124,7 +124,7 @@ ganon report --db-prefix ganon-complete-genomes-arc-bac-human-viral \
 ---
 
 # [Centrifuge](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml)
-Built on 22-July-2020. This took about 24 hours as run below. I had to move do it on a server with more RAM than our instances can provide.
+Built on 22-July-2020. I had to do it on a server with more RAM than our instances can provide.
 
 ## Creating conda environment
 

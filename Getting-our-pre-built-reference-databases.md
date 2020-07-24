@@ -37,7 +37,7 @@ tar -xzvf ganon-db.tar.gz
 ```
 
 ## Centrifuge
-This one was attempted to be assembled as detailed [here](Building-the-reference-databases#centrifuge), but it failed as noted and haven't been able to iron it out yet. This instead uses their pre-built version from the right side of their page [here](http://www.ccb.jhu.edu/software/centrifuge/). Compressed it is ~8 GB, fully unpacked it is ~XX GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was attempted to be assembled as detailed [here](Building-the-reference-databases#centrifuge), but it failed as noted and haven't been able to iron it out yet. This instead uses their pre-built version from the right side of their page [here](http://www.ccb.jhu.edu/software/centrifuge/). Compressed it is ~8 GB, fully unpacked it is ~11 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp astrobio@149.165.170.83:/vol_b/centrifuge-db.tar.gz .

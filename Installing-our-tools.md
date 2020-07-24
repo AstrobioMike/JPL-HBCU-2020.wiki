@@ -25,7 +25,7 @@ conda deactivate
 ## [Ganon](https://github.com/pirovc/ganon#ganon--)
 
 ```bash
-conda create -y -n ganon -c conda-forge -c bioconda -c defaults ganon=0.2.3 genome_updater=0.2.2
+conda create -y -n ganon -c conda-forge -c bioconda -c defaults ganon=0.2.3
 ```
 
 Then we can enter the environment with:
@@ -45,7 +45,7 @@ conda deactivate
 ## [Centrifuge](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml)
 
 ```bash
-conda create -y -n centrifuge -c conda-forge -c bioconda -c defaults centrifuge=1.0.4_beta blast=2.9.0
+conda create -y -n centrifuge -c conda-forge -c bioconda -c defaults centrifuge=1.0.4_beta
 ```
 
 Then we can enter the environment with:

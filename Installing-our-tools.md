@@ -1,4 +1,4 @@
-One way we can install the programs we are going to be using is with the glorious package and environment manager [conda](https://conda.io/docs/). If you're new to conda, I recommend going through the introduction to conda page on my site [here](https://astrobiomike.github.io/unix/conda-intro) 🙂
+One way we can install the programs we are going to be using is with the glorious package and environment manager [conda](https://conda.io/docs/). If you're new to conda, I recommend going through the [introduction to conda page](https://astrobiomike.github.io/unix/conda-intro) on my site 🙂
 
 ---
 

@@ -3,6 +3,5 @@
 * [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers)
 * [**Getting our pre-built databases**](getting-our-pre-built-reference-databases)
   * [**Building our reference databases**](Building-the-reference-databases)
-* [**Our metagenomic datasets**](our-metagenomic-datasets)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

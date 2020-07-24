@@ -38,6 +38,7 @@ tar -xzvf kraken2-standard-db.tar.gz
 ```
 
 ### Example run
+This example assumes we have installed these programs with conda and activated the proper environment as demonstrated [here](Installing-our-tools#kraken2bracken).
 
 Getting tiny example data:
 
@@ -84,6 +85,7 @@ tar -xzvf ganon-db.tar.gz
 ```
 
 ### Example run
+This example assumes we have installed these programs with conda and activated the proper environment as demonstrated [here](Installing-our-tools#ganon).
 
 Getting tiny example data:
 
@@ -125,6 +127,7 @@ tar -xzvf centrifuge-db.tar.gz
 ```
 
 ### Example run
+This example assumes we have installed these programs with conda and activated the proper environment as demonstrated [here](Installing-our-tools#centrifuge).
 
 Getting tiny example data:
 

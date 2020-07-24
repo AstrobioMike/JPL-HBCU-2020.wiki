@@ -20,3 +20,6 @@
 * Mike – [Managing and accessing our cloud computers](managing-and-accessing-our-cloud-computers)
 
 ---
+
+### Friday, 24 July
+* [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)

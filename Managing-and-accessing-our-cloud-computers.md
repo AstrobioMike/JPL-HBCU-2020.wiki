@@ -5,6 +5,9 @@ After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) a
 
 Here we will cover how to start up a computer (called an "instance"), how to access it, and how to manage our resources. 
 
+> **NOTE**  
+Using this interface is definitely a little strange at first, feel free to message me (Mike) anytime on Slack if you have any questions or want help with anything 🙂
+
 ---
 
 ### Page Contents

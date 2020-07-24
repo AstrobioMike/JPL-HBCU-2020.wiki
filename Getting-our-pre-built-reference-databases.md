@@ -4,8 +4,11 @@ The databases can sometimes take while to build, so we built them beforehand (co
 * [Finding our additional storage drive location](Getting-our-pre-built-reference-databases#finding-our-additional-storage-drive-location)
 * [Copying over and unpacking the databases](Getting-our-pre-built-reference-databases#copying-over-and-unpacking-the-databases)
   * [Kraken2/Bracken](Getting-our-pre-built-reference-databases#kraken2bracken)
+    * [Example usage](Getting-our-pre-built-reference-databases#example-run)
   * [Ganon](Getting-our-pre-built-reference-databases#ganon)
+    * [Example usage](Getting-our-pre-built-reference-databases#example-run-1)
   * [Centrifuge](Getting-our-pre-built-reference-databases#centrifuge)
+    * [Example usage](Getting-our-pre-built-reference-databases#example-run-2)
 
 ---
 

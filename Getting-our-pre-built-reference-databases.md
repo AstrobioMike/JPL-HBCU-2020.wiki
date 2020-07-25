@@ -145,7 +145,7 @@ centrifuge -x centrifuge-db/centrifuge-06-Dec-2016 \
            -k 1 -p 6
 ```
 
-If helpful, we can make a kraken-style output, e.g.:
+If helpful, we can make a kraken-style summary output, e.g.:
 
 ```bash
 centrifuge-kreport -x centrifuge-db/centrifuge-06-Dec-2016 sample-1-centrifuge-out.tsv > sample-1-centrifuge-reformatted-out.tsv

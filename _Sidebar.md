@@ -4,5 +4,6 @@
 * [**Installing our tools**](installing-our-tools)
 * [**Getting our pre-built databases**](getting-our-pre-built-reference-databases)
   * [**Building our reference databases**](Building-the-reference-databases)
+* [**Getting our metagenomic datasets**](getting-our-metagenomic-datasets)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

@@ -17,5 +17,6 @@ The wiki serves as the main hub for the 2020 NASA JPL HBCU Summer Internship pro
 * [Installing our tools](installing-our-tools)
 * [Getting our pre-built reference databases](getting-our-pre-built-reference-databases)
   * [Building our reference databases](Building-the-reference-databases)
+* [Getting our metagenomic datasets](getting-our-metagenomic-datasets)
 * [Recommended reading](recommended-reading)
 * [Citing cloud provider](citing-cloud-provider)

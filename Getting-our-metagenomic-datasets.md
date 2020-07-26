@@ -4,7 +4,7 @@ We will be working with 8 sample datasets of metagenomic reads. Illumina sequenc
 These can be downloaded to our instances and unpacked with the following commands (they are ~5 GB in total):
 
 ```bash
-curl -LO https://ndownloader.figshare.com/files/24079451
+curl -L -o metagenomic-read-files.tar.gz https://ndownloader.figshare.com/files/24079451
 
 tar -xzvf metagenomic-read-files.tar.gz
 ```

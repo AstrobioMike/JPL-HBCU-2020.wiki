@@ -1,4 +1,4 @@
-We will be working with 8 sample datasets of metagenomic reads. Illumina sequencing is often done as [paired-end sequencing](https://www.illumina.com/science/technology/next-generation-sequencing/plan-experiments/paired-end-vs-single-read.html), which is the case for these datasets. This means there is a "forward" and "reverse" read file for each sample. So there are in total 16 files for our 8 samples.
+We will be working with 8 sample datasets of metagenomic reads. Illumina sequencing is often done as [paired-end sequencing](https://www.illumina.com/science/technology/next-generation-sequencing/plan-experiments/paired-end-vs-single-read.html), which is the case for these datasets. This means there is a "forward" and "reverse" read file for each sample (commonly designated as "R1" and "R2" as below). So there are in total 16 files for our 8 samples.
 
 ## Downloading samples
 These can be downloaded to our instances and unpacked with the following commands (they are ~5 GB in total):

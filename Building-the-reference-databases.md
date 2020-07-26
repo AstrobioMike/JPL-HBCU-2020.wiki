@@ -44,7 +44,7 @@ Removing intermediate files (saves a lot of space):
 kraken2-build --clean --db kraken2-standard-db/
 ```
 
-See [here](Getting-our-pre-built-reference-databases#example-run) for an example kraken2 and bracken run. 
+See [here](Getting-our-pre-built-reference-databases#example-run) for an example `kraken2` and `bracken` run. 
 
 ---
 
@@ -67,7 +67,7 @@ Generally following their instructions [here](https://github.com/pirovc/ganon#do
 genome_updater.sh -g archaea,bacteria,human,viral -d refseq -l "Complete Genome" -f genomic.fna.gz,assembly_report.txt -o refseq-complete-genomes-arc-bac-human-viral -b v1 -a -m -u -r -p -t 42
 ```
 
-See [here](Getting-our-pre-built-reference-databases#example-run-1) for an example ganon run. 
+See [here](Getting-our-pre-built-reference-databases#example-run-1) for an example `ganon` run. 
 
 ### Building reference db
 
@@ -126,4 +126,4 @@ centrifuge-build -p 16 --bmax 1342177280 --conversion-table seqid2taxid.map \
 rm -rf input-sequences.fna library/
 ```
 
-See [here](Getting-our-pre-built-reference-databases#example-run-2) for an example centrifuge run. 
+See [here](Getting-our-pre-built-reference-databases#example-run-2) for an example `centrifuge` run. 

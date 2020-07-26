@@ -129,7 +129,7 @@ ganon report --db-prefix ganon-complete-genomes-arc-bac-human-viral \
 ---
 
 # [Centrifuge](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml)
-Build attempt tried on 22-July-2020. I had to do it on a server with more RAM than our instances can provide. But for now this is failing for me (`Error: Encountered exception: 'No more suffixes'` after ~24 hours). Going to have to use their pre-built one (from the right side of [this page](http://www.ccb.jhu.edu/software/centrifuge/)), which still includes RefSeq bacteria, archaea, viruses, and human genomes, but is older.
+Built on 22-July-2020. (I had to do it on a server with more RAM than our instances can provide.) 
 
 ## Creating conda environment
 
@@ -166,17 +166,15 @@ cat library/bacteria/*.fna >> input-sequences.fna
 ### Building reference db
 
 ```bash
-centrifuge-build -p 50 --conversion-table seqid2taxid.map \
+centrifuge-build -p 16 --bmax 1342177280 --conversion-table seqid2taxid.map \
                  --taxonomy-tree taxonomy/nodes.dmp --name-table taxonomy/names.dmp \
-                 input-sequences.fna centrifuge
+                 input-sequences.fna centrifuge-complete-genomes-arc-bac-human-viral
 ```
-
-This failed after ~24 hours with `Error: Encountered exception: 'No more suffixes'`. Unable to solve or track down currently. As noted [above](Building-the-reference-databases#centrifuge), instead using their pre-built one for now.
 
 ### Removing unneeded files
 
 ```bash
-# rm -rf input-sequences.fna library/
+rm -rf input-sequences.fna library/
 ```
 
 ## Example run
@@ -191,7 +189,7 @@ curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 This is just an example. Parameters and settings are not special here. Consult their [documentation](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml#wrapper) and help menu (`centrifuge -h`), and be sure the files we are pointing to are where we think they are 🙂
 
 ```bash
-centrifuge -x centrifuge-06-Dec-2016 -1 sample-1-R1.fq.gz -2 sample-1-R2.fq.gz \
+centrifuge -x centrifuge-complete-genomes-arc-bac-human-viral -1 sample-1-R1.fq.gz -2 sample-1-R2.fq.gz \
            -S sample-1-centrifuge-out.tsv --report-file sample-1-centrifuge-report.tsv \
            -k 1 -p 6
 ```

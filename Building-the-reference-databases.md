@@ -2,11 +2,8 @@ This page holds the code that was used to build each of our databases.
 
 ### Page Contents
 * [Kraken2/Bracken](Building-the-reference-databases#kraken2bracken)
-  * [Example usage](Building-the-reference-databases##example-run)
 * [Ganon](Building-the-reference-databases#ganon)
-  * [Example usage](Building-the-reference-databases##example-run-1)
 * [Centrifuge](Building-the-reference-databases#centrifuge)
-  * [Example usage](Building-the-reference-databases##example-run-2)
 
 # [Kraken2](https://github.com/DerrickWood/kraken2/wiki/Manual)/[Bracken](https://github.com/jenniferlu717/Bracken#bracken-253-abundance-estimation)
 This was built on 20-July-2020. (Initially built on S1.Xxlarge instance.)
@@ -47,31 +44,7 @@ Removing intermediate files (saves a lot of space):
 kraken2-build --clean --db kraken2-standard-db/
 ```
 
-## Example run
-
-Getting tiny example data:
-
-```bash
-curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
-curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
-```
-
-### Kraken2
-This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/DerrickWood/kraken2/wiki/Manual) and help menu (`kraken2 -h`), and be sure the files we are pointing to are where we think they are relative to us 🙂
-
-```bash
-kraken2 --db kraken2-standard-db/ --threads 6 \
-        --output sample-1-kraken2-out.txt --report sample-1-kraken2-report.txt \
-        --paired sample-1-R1.fq.gz sample-1-R2.fq.gz
-```
-
-### Bracken
-Same deal, this is just an example. Parameters and settings are not special here, consult their [documentation](https://github.com/jenniferlu717/Bracken#step-3-run-bracken-for-abundance-estimation) and help menu (`bracken -h`), and be sure the files we are pointing to are where we think they are relative to us 🙂
-
-```bash
-bracken -r 150 -d kraken2-standard-db/ -i sample-1-kraken2-report.txt \
-        -o sample-1-bracken-out.tsv
-```
+See [here](Getting-our-pre-built-reference-databases#example-run) for an example kraken2 and bracken run. 
 
 ---
 
@@ -94,36 +67,12 @@ Generally following their instructions [here](https://github.com/pirovc/ganon#do
 genome_updater.sh -g archaea,bacteria,human,viral -d refseq -l "Complete Genome" -f genomic.fna.gz,assembly_report.txt -o refseq-complete-genomes-arc-bac-human-viral -b v1 -a -m -u -r -p -t 42
 ```
 
+See [here](Getting-our-pre-built-reference-databases#example-run-1) for an example ganon run. 
+
 ### Building reference db
 
 ```bash
 ganon build --db-prefix ganon-complete-genomes-arc-bac-human-viral --input-directory refseq-complete-genomes-arc-bac-human-viral/v1/files/ --input-extension "_genomic.fna.gz" -t 44
-```
-
-## Example run
-
-Getting tiny example data:
-
-```bash
-curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
-curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
-```
-
-This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/pirovc/ganon#ganon--) and help menu (`ganon -h`, `ganon classify -h`), and be sure the files we are pointing to are where we think they are relative to us 🙂
-
-```bash
-ganon classify --db-prefix ganon-complete-genomes-arc-bac-human-viral \
-               --paired-reads sample-1-R1.fq.gz sample-1-R2.fq.gz\
-               -t 6 -o sample-1-ganon-out
-```
-
-Can filter/modify report with the `ganon report` command, here's one example:
-
-```bash
-ganon report --db-prefix ganon-complete-genomes-arc-bac-human-viral \
-             --rep-file sample-1-ganon-out.rep \
-             --min-matches-perc 50 --ranks species \
-             --output-report sample-1-ganon-out-min-match-50-species.tre
 ```
 
 ---
@@ -177,20 +126,4 @@ centrifuge-build -p 16 --bmax 1342177280 --conversion-table seqid2taxid.map \
 rm -rf input-sequences.fna library/
 ```
 
-## Example run
-
-Getting tiny example data:
-
-```bash
-curl -L -o sample-1-R1.fq.gz https://ndownloader.figshare.com/files/23237460
-curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
-```
-
-This is just an example. Parameters and settings are not special here. Consult their [documentation](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml#wrapper) and help menu (`centrifuge -h`), and be sure the files we are pointing to are where we think they are 🙂
-
-```bash
-centrifuge -x centrifuge-complete-genomes-arc-bac-human-viral -1 sample-1-R1.fq.gz -2 sample-1-R2.fq.gz \
-           -S sample-1-centrifuge-out.tsv --report-file sample-1-centrifuge-report.tsv \
-           -k 1 -p 6
-```
-
+See [here](Getting-our-pre-built-reference-databases#example-run-2) for an example centrifuge run. 

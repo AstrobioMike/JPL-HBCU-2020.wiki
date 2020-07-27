@@ -1,0 +1,13 @@
+## Assignment for Tuesday, July 28
+
+* Each group to present a 15 minute talk about their assigned software tool
+* Information based on material in the relevant manuscript
+* All group members can take turns/have designated presenters, up to them
+* Mainly focus on the method:
+  * what's new about it?
+  * why was it developed?
+  * what are its advantages and disadvantages?
+* How did the authors show their method works?
+
+
+---

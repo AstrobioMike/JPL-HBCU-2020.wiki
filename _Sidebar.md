@@ -1,5 +1,6 @@
 * [**Home**](home)
 * [**Presented material**](presented-material)
+* [**Assignments**](assignments)
 * [**Managing and accessing our cloud computers**](managing-and-accessing-our-cloud-computers)
 * [**Installing our tools**](installing-our-tools)
 * [**Getting our pre-built databases**](getting-our-pre-built-reference-databases)

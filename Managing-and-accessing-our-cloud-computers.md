@@ -107,6 +107,7 @@ After selecting it, we are brought to the following screen, with a few options w
 2. Make sure the Allocation Source is set to TG-DEB200016
 3. The Provider should be ok with being either "Jetstream - TACC" or "Jetstream - Indiana University", but if you end up getting an error when trying to start the instance, maybe try specifically on "Jetstream – Indiana University"
 4. The Instance Size for now should be set to "m1.medium (CPU:6, MEM: 16 GB, Disk: 60 GB)"
+5. The image version below says 1.0 in the picture, but use whatever it starts on when going through the process. It's not a problem if it's e.g. 1.1 or higher.
 
 So at the end, things should look something like this (though the green bars at the bottom will be different):
 

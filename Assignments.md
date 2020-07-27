@@ -8,6 +8,7 @@
   * why was it developed?
   * what are its advantages and disadvantages?
 * How did the authors show their method works?
+* Focus on the computational part of the method
 
 
 ---

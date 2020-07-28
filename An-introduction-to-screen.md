@@ -2,6 +2,20 @@
 
 The `screen` program let's us start a terminal session that will be safe and keep running even if we get disconnected from our instances, or if we just want to disconnect but leave the process running because maybe it takes a long time. This is going to be a very quick intro to a few fundamentals of `screen` that will let us utilize this very helpful program 🙂
 
+---
+
+### Page Contents
+* [Connecting to our instance](an-introduction-to-screen#connecting-to-our-instance)
+* [Starting a `screen` session](an-introduction-to-screen#starting-a-screen-session)
+* [Detaching from an active `screen`](an-introduction-to-screen#detaching-from-an-active-screen)
+* [Re-attaching to an active `screen`](an-introduction-to-screen#re-attaching-to-an-active-screen)
+* [Exiting and closing a `screen`](an-introduction-to-screen#exiting-and-closing-a-screen)
+* [Starting a `screen` with a specific name](an-introduction-to-screen#starting-a-screen-with-a-specific-name)
+* [A note on re-attaching to a `screen` that says it is currently attached](https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/an-introduction-to-screen#a-note-on-re-attaching-to-a-screen-that-says-it-is-currently-attached)
+* [Summary](an-introduction-to-screen#summary)
+
+---
+
 ## Connecting to our instance
 If we don't have an instance running right now (check in your [JetStream](https://use.jetstream-cloud.org/application/dashboard) account), we should start one up following the steps laid out [here](https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance).
 
@@ -110,7 +124,8 @@ screen -ls
 <br>
 
 Now let's look at how to re-attach to that currently running `screen`.
-## Re-attaching to a running `screen`
+
+## Re-attaching to an active `screen`
 To re-attach, we just need to provide the `-R` flag and name of the `screen` we want to re-attach to. We can see the name of the screen in the output from `screen -ls` and copy it, then I would re-attach to the `screen` in this example like so:
 
 ```bash

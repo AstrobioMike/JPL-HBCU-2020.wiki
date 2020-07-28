@@ -6,5 +6,6 @@
 * [**Getting our pre-built databases**](getting-our-pre-built-reference-databases)
   * [**Building our reference databases**](Building-the-reference-databases)
 * [**Getting our metagenomic datasets**](getting-our-metagenomic-datasets)
+* [**An introduction to `screen`**](an-introduction-to-screen)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)

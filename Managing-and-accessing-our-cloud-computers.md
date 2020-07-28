@@ -1,5 +1,5 @@
 # Overview
-We are using computational resources provided by an organization known as [XSEDE](https://www.xsede.org/about/what-we-do) and managed through what's known as [Jetstream](https://use.jetstream-cloud.org/application/dashboard). 
+We are using computational resources provided by an organization known as [XSEDE](https://www.xsede.org/about/what-we-do) and managed through what's known as [**Jetstream**](https://use.jetstream-cloud.org/application/dashboard). 
 
 After you created an account [here at XSEDE](https://portal.xsede.org/#/guest) and sent me your username, I added you to our allocation which was awarded for this internship program (the documents for that proposal are stored [here](https://github.com/AstrobioMike/JPL-HBCU-2020/tree/master/jetstream-xsede-proposal) if wanted for a future example).
 

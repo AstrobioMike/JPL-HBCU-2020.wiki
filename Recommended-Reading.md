@@ -1,7 +1,3 @@
-### General
-[Bioinformatics – An introduction for computer scientists](https://dl.acm.org/doi/10.1145/1031120.1031122), Cohen 2004  
-[PDF download](https://legacy.cs.indiana.edu/~predrag/files/cohen_2004.pdf)  
-
 ### Tools
 
 [Kraken: ultrafast metagenomic sequence classification using exact alignments](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46), Wood and Salzberg 2014  
@@ -38,4 +34,7 @@
 [Evaluation of shotgun metagenomics sequence classification methods using *in silico* and *in vitro* simulated communities](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0788-5), Peabody et al. 2015  
 [PDF download](https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-015-0788-5)  
 
+### General
+[Bioinformatics – An introduction for computer scientists](https://dl.acm.org/doi/10.1145/1031120.1031122), Cohen 2004  
+[PDF download](https://legacy.cs.indiana.edu/~predrag/files/cohen_2004.pdf)  
 

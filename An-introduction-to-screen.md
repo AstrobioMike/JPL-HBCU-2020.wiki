@@ -17,7 +17,7 @@ The `screen` program let's us start a terminal session that will be safe and kee
 ---
 
 ## Connecting to our instance
-If we don't have an instance running right now (check in your [JetStream](https://use.jetstream-cloud.org/application/dashboard) account), we should start one up following the steps laid out [here](https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance).
+If we don't have an instance running right now (check in your [JetStream](https://use.jetstream-cloud.org/application/dashboard) account), and we want to actively follow along with this page, we should start one up following the steps laid out [here](https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/Managing-and-accessing-our-cloud-computers#starting-up-a-computer-instance).
 
 Then once we have it running, we want to connect to it. There are 2 paths for doing that laid out [here](https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/Managing-and-accessing-our-cloud-computers#accessing-our-instances). 
 

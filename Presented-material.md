@@ -23,3 +23,9 @@
 
 ### Friday, 24 July
 * Mike – [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)
+
+---
+
+### Tuesday, 28 July
+* Mike – [An introduction to `screen`](an-introduction-to-screen)
+

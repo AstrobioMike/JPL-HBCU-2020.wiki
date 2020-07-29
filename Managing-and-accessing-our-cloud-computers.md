@@ -105,7 +105,7 @@ After selecting it, we are brought to the following screen, with a few options w
 
 1. Name the instance something more specific if you'd like
 2. Make sure the Allocation Source is set to TG-DEB200016
-3. The Provider should be ok with being either "Jetstream - TACC" or "Jetstream - Indiana University", but if you end up getting an error when trying to start the instance, maybe try specifically on "Jetstream – Indiana University"
+3. The Provider should be ok with being either "Jetstream - TACC" or "Jetstream - Indiana University", but if you end up getting an error when trying to start the instance, trying whatever the other provider is can sometimes help
 4. **For Instance Size, if we are starting an instance that will be running one of our 3 primary tools, it needs to be "m1.xxlarge (CPU: 44, Mem: 120 GB, Disk: 60 GB)" – which is different from the picture below.** If starting an instance to do some other work, it is likely a smaller one of "m1.medium (CPU:6, MEM: 16 GB, Disk: 60 GB)" will be sufficient. Feel free to message Mike on Slack if unsure 🙂
 5. The image version below says 1.0 in the picture, but use whatever it starts on when going through the process. It's not a problem if it's e.g. 1.1 or higher.
 

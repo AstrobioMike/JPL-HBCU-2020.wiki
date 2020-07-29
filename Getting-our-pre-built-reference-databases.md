@@ -1,4 +1,4 @@
-The databases can sometimes take while to build, so we built them beforehand (code used to build is [here](Building-the-reference-databases)). **Before downloading these with the commands below, we want to have added our additional storage volume as laid out [here](Managing-and-accessing-our-cloud-computers#adding-additional-storage).** 
+The databases can sometimes take while to build, so we built them beforehand (code used to build is [here](Building-the-reference-databases)). **Before downloading these with the commands below, we want to have added our additional storage volume as laid out [here](Managing-and-accessing-our-cloud-computers#adding-additional-storage), so we can put them in that storage volume. They will not fit in our instance's regular storage.**
 
 ---
 

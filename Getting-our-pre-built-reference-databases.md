@@ -108,9 +108,8 @@ We can filter/modify the output from that with the `ganon report` command, here'
 
 ```bash
 ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
-             --rep-file sample-1-ganon-out.rep \
-             --min-matches-perc 50 --ranks species \
-             --output-report sample-1-ganon-out-min-match-50-species.tre
+             --rep-file sample-1-ganon-out.rep --ranks species \
+             --output-report sample-1-ganon-out-species.tre
 ```
 
 ---

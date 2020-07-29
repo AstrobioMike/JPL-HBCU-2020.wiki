@@ -24,7 +24,7 @@ cd /vol_b/
 ---
 
 # Copying over and unpacking the databases
-Downloading and unpacking these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂
+**Downloading and unpacking these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂**
 
 ## Kraken2/Bracken
 This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~35 GB compressed and ~45 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):

@@ -1,5 +1,7 @@
 One way we can install the programs we are going to be using is with the glorious package and environment manager [conda](https://conda.io/docs/). If you're new to conda, I recommend going through the [introduction to conda page](https://astrobiomike.github.io/unix/conda-intro) on my site 🙂
 
+**The instance we want to run these programs on, and therefore that we are going to run these installation commands on, needs to be of size: "m1.xxlarge (CPU: 44, Mem: 120 GB, Disk: 60 GB)".** The [Managing and accessing our cloud computers page](managing-and-accessing-our-cloud-computers) walks through the process of launching an instance.
+
 ---
 
 ## [Kraken2](https://github.com/DerrickWood/kraken2/wiki/Manual)/[Bracken](https://github.com/jenniferlu717/Bracken#bracken-253-abundance-estimation)

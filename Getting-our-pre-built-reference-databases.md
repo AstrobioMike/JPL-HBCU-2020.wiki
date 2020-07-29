@@ -1,4 +1,4 @@
-The databases can sometimes take while to build, so we built them beforehand (code used to build is [here](Building-the-reference-databases)). **Before downloading these with the commands below, we want to have added our additional storage volume as laid out [here](Managing-and-accessing-our-cloud-computers#adding-additional-storage), so we can put them in that storage volume.** They will not fit in our instance's regular storage.
+The databases can sometimes take while to build, so we built them beforehand (code used to build is [here](Building-the-reference-databases)). **Before downloading these with the commands below, we want to have added our additional storage volume as laid out [here](Managing-and-accessing-our-cloud-computers#adding-additional-storage), so we can put them in that storage volume.** They will not fit in our instance's regular storage. 
 
 ---
 
@@ -24,7 +24,7 @@ cd /vol_b/
 ---
 
 # Copying over and unpacking the databases
-You only need to take the one your group is working on, unless you want to play with more 🙂
+Downloading and unpacking these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂
 
 ## Kraken2/Bracken
 This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~35 GB compressed and ~45 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):

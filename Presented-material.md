@@ -17,15 +17,15 @@
 ---
 
 ### Thursday, 23 July
-* Mike – [Managing and accessing our cloud computers](managing-and-accessing-our-cloud-computers)
+* [Managing and accessing our cloud computers](managing-and-accessing-our-cloud-computers)
 
 ---
 
 ### Friday, 24 July
-* Mike – [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)
+* [Unix Crash Course](https://astrobiomike.github.io/unix/unix-intro)
 
 ---
 
 ### Tuesday, 28 July
-* Mike – [An introduction to `screen`](an-introduction-to-screen)
+* [An introduction to `screen`](an-introduction-to-screen)
 

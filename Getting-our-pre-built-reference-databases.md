@@ -4,7 +4,7 @@ The databases can sometimes take while to build, so we built them beforehand (co
 
 ### Page contents
 * [Finding our additional storage drive location](Getting-our-pre-built-reference-databases#finding-our-additional-storage-drive-location)
-* [Copying over and unpacking the databases](Getting-our-pre-built-reference-databases#copying-over-and-unpacking-the-databases)
+* [Copying over and unpacking the databases](Getting-our-pre-built-reference-databases#copying-over-the-databases)
   * [Kraken2/Bracken](Getting-our-pre-built-reference-databases#kraken2bracken)
     * [Example usage](Getting-our-pre-built-reference-databases#example-run)
   * [Ganon](Getting-our-pre-built-reference-databases#ganon)
@@ -27,16 +27,10 @@ cd /vol_b/
 **Downloading these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂**
 
 ## Kraken2/Bracken
-This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~35 GB compressed and ~45 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~48 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-scp astrobio@149.165.170.83:/vol_b/kraken2-standard-db.tar.gz .
-```
-
-And we can unpack it with:
-
-```bash
-tar -xzvf kraken2-standard-db.tar.gz
+scp -r astrobio@149.165.170.83:/vol_b/kraken2-db/ .
 ```
 
 ### Example run
@@ -53,7 +47,7 @@ curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/DerrickWood/kraken2/wiki/Manual) and help menu (`kraken2 -h`) while figuring out how you want to run things 🙂 
 
 ```bash
-kraken2 --db kraken2-standard-db/ --threads 6 \
+kraken2 --db kraken2-db/ --threads 6 \
         --output sample-1-kraken2-out.txt --report sample-1-kraken2-report.txt \
         --paired sample-1-R1.fq.gz sample-1-R2.fq.gz
 ```
@@ -62,7 +56,7 @@ kraken2 --db kraken2-standard-db/ --threads 6 \
 Same deal, this is just an example. Parameters and settings are not special here, consult their [documentation](https://github.com/jenniferlu717/Bracken#step-3-run-bracken-for-abundance-estimation) and help menu (`bracken -h`) while figuring out how you want to run things 🙂 
 
 ```bash
-bracken -r 150 -d kraken2-standard-db/ -i sample-1-kraken2-report.txt \
+bracken -r 150 -d kraken2-db/ -i sample-1-kraken2-report.txt \
         -o sample-1-bracken-out.tsv
 ```
 

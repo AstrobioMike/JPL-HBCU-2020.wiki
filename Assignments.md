@@ -28,3 +28,12 @@
 
 * Get the metagenomic dataset
   * https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-metagenomic-datasets
+
+
+## Assignment for Week 3
+
+* Each team run your assigned classifier on the dataset, & map the reads to the database
+* Example run commands are here: 
+     https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-pre-built-reference-databases
+* You will have to customize the command (think of ways to automate it)
+* Record run times, resource usage, errors, warnings, output logs & of course commands. Use: https://hackmd.io for keeping a markdown.

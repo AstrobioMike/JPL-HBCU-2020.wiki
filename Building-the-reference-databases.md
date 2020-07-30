@@ -49,7 +49,7 @@ See [here](Getting-our-pre-built-reference-databases#example-run) for an example
 ---
 
 # [Ganon](https://github.com/pirovc/ganon#ganon--)
-Built on 20-July-2020. (Initially built on S1.Xxlarge instance.)
+Built on 29-July-2020. (Initially built on S1.Xxlarge instance.)
 
 ## Creating conda environment
 
@@ -61,19 +61,19 @@ conda activate ganon
 
 ## Setting up reference db
 ### Downloading reference genomes
-Generally following their instructions [here](https://github.com/pirovc/ganon#downloading-sequences). Roughly matching what will be in [kraken2's standard db](https://github.com/DerrickWood/kraken2/wiki/Manual#standard-kraken-2-database): bacterial, archaeal, viral, and human genome (just missing UniVec_core, as I can't find it, but it's tiny). 
+Generally following their instructions [here](https://github.com/pirovc/ganon#downloading-sequences). Matching what will be in [kraken2's standard db](https://github.com/DerrickWood/kraken2/wiki/Manual#standard-kraken-2-database): bacterial, archaeal, viral, fungi, and human genome (just missing UniVec_core, as I can't find it, but it's tiny and made to capture synthetic sequencing stuff like adapters). 
 
 ```bash
-genome_updater.sh -g archaea,bacteria,human,viral -d refseq -l "Complete Genome" -f genomic.fna.gz,assembly_report.txt -o refseq-complete-genomes-arc-bac-human-viral -b v1 -a -m -u -r -p -t 42
+genome_updater.sh -g archaea,bacteria,human,viral,fungi -d refseq -l "Complete Genome" -f genomic.fna.gz,assembly_report.txt -o refseq-complete-genomes-arc-bac-human-viral-fungi -b v1 -a -m -u -r -p -t 42
 ```
-
-See [here](Getting-our-pre-built-reference-databases#example-run-1) for an example `ganon` run. 
 
 ### Building reference db
 
 ```bash
-ganon build --db-prefix ganon-complete-genomes-arc-bac-human-viral --input-directory refseq-complete-genomes-arc-bac-human-viral/v1/files/ --input-extension "_genomic.fna.gz" -t 44
+ganon build --db-prefix ganon-complete-genomes-arc-bac-human-viral-fungi --input-directory refseq-complete-genomes-arc-bac-human-viral-fungi/v1/files/ --input-extension "_genomic.fna.gz" -t 42
 ```
+
+See [here](Getting-our-pre-built-reference-databases#example-run-1) for an example `ganon` run. 
 
 ---
 

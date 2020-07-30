@@ -16,15 +16,15 @@
 
 ## Assignment for Thursday, July 30
 
-*Each team set up their Jetstream instances (1 per team)
-Instance: m1.xxlarge (CPU: 44, Mem: 120 GB, Disk: 60 GB) + attach Volume (250 Gb)
+* Each team set up their Jetstream instances (1 per team)
+  * Instance: m1.xxlarge (CPU: 44, Mem: 120 GB, Disk: 60 GB) + attach Volume (250 Gb)
 
-*Install your assigned software tool:
-– follow from here: https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/installing-our-tools
-(link will be in Slack)
+* Install your assigned software tool:
+  * follow from here: https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/installing-our-tools
+  
 
-*Download specific Reference Database file that we have created
-https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-pre-built-reference-databases
+* Download specific Reference Database file that we have created
+  https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-pre-built-reference-databases
 
-*Get the metagenomic dataset
-https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-metagenomic-datasets
+* Get the metagenomic dataset
+  * https://github.com/AstrobioMike/JPL-HBCU-2020/wiki/getting-our-metagenomic-datasets

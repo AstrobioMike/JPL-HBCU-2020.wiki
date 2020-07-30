@@ -23,8 +23,8 @@ cd /vol_b/
 
 ---
 
-# Copying over and unpacking the databases
-**Downloading and unpacking these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂**
+# Copying over the databases
+**Downloading these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂**
 
 ## Kraken2/Bracken
 This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~35 GB compressed and ~45 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
@@ -74,16 +74,10 @@ Depending on how things are being evaluated, we may or may not need/want the `br
 ---
 
 ## Ganon
-This one was assembled as detailed [here](Building-the-reference-databases#ganon). It is ~61 GB compressed and ~99 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#ganon). It is ~99 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-scp astrobio@149.165.170.83:/vol_b/ganon-db.tar.gz .
-```
-
-And we can unpack it with:
-
-```bash
-tar -xzvf ganon-db.tar.gz
+scp -r astrobio@149.165.170.83:/vol_b/ganon-db/ .
 ```
 
 ### Example run
@@ -99,7 +93,7 @@ curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 This is just an example. Parameters and settings are not special here. Consult their [documentation](https://github.com/pirovc/ganon#ganon--) and help menu (`ganon -h`, `ganon classify -h`) while figuring out how you want to run things 🙂
 
 ```bash
-ganon classify --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
+ganon classify --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral-fungi \
                --paired-reads sample-1-R1.fq.gz sample-1-R2.fq.gz\
                -t 6 -o sample-1-ganon-out
 ```
@@ -107,7 +101,7 @@ ganon classify --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
 We can filter/modify the output from that with the `ganon report` command, here's one example:
 
 ```bash
-ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral \
+ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral-fungi \
              --rep-file sample-1-ganon-out.rep --ranks species \
              --output-report sample-1-ganon-out-species.tre
 ```

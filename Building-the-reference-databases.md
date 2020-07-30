@@ -6,7 +6,7 @@ This page holds the code that was used to build each of our databases.
 * [Centrifuge](Building-the-reference-databases#centrifuge)
 
 # [Kraken2](https://github.com/DerrickWood/kraken2/wiki/Manual)/[Bracken](https://github.com/jenniferlu717/Bracken#bracken-253-abundance-estimation)
-This was built on 20-July-2020. (Initially built on S1.Xxlarge instance.)
+This was initially built on 20-July-2020, and fungi added on 29-July-2020. (Initially built on S1.Xxlarge instance.)
 
 ## Creating conda environment
 
@@ -24,24 +24,50 @@ mkdir kraken2-standard-db
 ```
 
 ### Downloading and building reference database
+This was initially built without fungi, so still detailed below that way, but this is not the optimum way to build this time-wise if doing it new, as this way does the build twice. 
+
 Downloading reference info (note, this also masks low-complexity regions by default):
 
 ```bash
 kraken2-build --standard --db kraken2-standard-db/ --threads 42
 ```
 
+**Adding fungi**
+
+Making a copy in case things go south:
+
+```bash
+cp -r full-kraken2-standard-db/ full-kraken2-standard-db-plus-fungi/
+```
+
+```bash
+kraken2-build --download-library fungi --db full-kraken2-standard-db-plus-fungi
+```
+
+Need to delete db files for it to build again:
+
+```bash
+rm full-kraken2-standard-db-plus-fungi/*.k2d full-kraken2-standard-db-plus-fungi/*kraken full-kraken2-standard-db-plus-fungi/*distrib seqid2taxid.map
+```
+
+And building:
+
+```bash
+kraken2-build --build --db full-kraken2-standard-db-plus-fungi --threads 42
+```
+
 ## Setting up Bracken
 Roughly following along from [here](https://github.com/jenniferlu717/Bracken#bracken-253-abundance-estimation). 
 
 ```bash
-bracken-build -d kraken2-standard-db -t 42 -l 150
+bracken-build -d full-kraken2-standard-db-plus-fungi -t 42 -l 150
 ```
 
 ## Clean up
 Removing intermediate files (saves a lot of space):
 
 ```bash
-kraken2-build --clean --db kraken2-standard-db/
+kraken2-build --clean --db full-kraken2-standard-db-plus-fungi/
 ```
 
 See [here](Getting-our-pre-built-reference-databases#example-run) for an example `kraken2` and `bracken` run. 

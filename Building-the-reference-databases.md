@@ -104,7 +104,7 @@ See [here](Getting-our-pre-built-reference-databases#example-run-1) for an examp
 ---
 
 # [Centrifuge](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml)
-Built on 22-July-2020. (I had to do it on a server with more RAM than our instances can provide.) 
+Built on 29-July-2020. (I had to do it on a server with more RAM than our instances can provide.) 
 
 ## Creating conda environment
 
@@ -122,7 +122,7 @@ Generally following their instructions [here](https://ccb.jhu.edu/software/centr
 ```bash
 centrifuge-download -o taxonomy taxonomy
 
-centrifuge-download -P 42 -o library -m -d "archaea,bacteria,viral" refseq > seqid2taxid.map
+centrifuge-download -P 42 -o library -m -d "archaea,bacteria,viral,fungi" refseq > seqid2taxid.map
 ```
 
 Adding human:
@@ -135,6 +135,7 @@ Catting sequences together:
 cat library/archaea/*.fna > input-sequences.fna
 cat library/vertebrate_mammalian/*.fna >> input-sequences.fna
 cat library/viral/*.fna >> input-sequences.fna
+cat library/fungi/*.fna >> input-sequences.fna
 cat library/bacteria/*.fna >> input-sequences.fna
 ```
 
@@ -143,7 +144,7 @@ cat library/bacteria/*.fna >> input-sequences.fna
 ```bash
 centrifuge-build -p 16 --bmax 1342177280 --conversion-table seqid2taxid.map \
                  --taxonomy-tree taxonomy/nodes.dmp --name-table taxonomy/names.dmp \
-                 input-sequences.fna centrifuge-complete-genomes-arc-bac-human-viral
+                 input-sequences.fna centrifuge-complete-genomes-arc-bac-human-viral-fungi
 ```
 
 ### Removing unneeded files

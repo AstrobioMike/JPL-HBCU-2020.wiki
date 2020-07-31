@@ -27,7 +27,7 @@ cd /vol_b/
 **Downloading these can take a little bit, maybe over an hour for the larger ones. So you might want to consider running the commands inside a `screen` as introduced on [this page](an-introduction-to-screen) 🙂**
 
 ## Kraken2/Bracken
-This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~48 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#kraken2bracken). It is ~48 GB. Be sure you are in your added volume (see top of page), and it can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp -r astrobio@149.165.170.83:/vol_b/kraken2-db/ .
@@ -68,7 +68,7 @@ Depending on how things are being evaluated, we may or may not need/want the `br
 ---
 
 ## Ganon
-This one was assembled as detailed [here](Building-the-reference-databases#ganon). It is ~100 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#ganon). It is ~100 GB. Be sure you are in your added volume (see top of page), and it can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp -r astrobio@149.165.170.83:/vol_b/ganon-db/ .
@@ -103,7 +103,7 @@ ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral-fun
 ---
 
 ## Centrifuge
-This one was assembled as detailed [here](Building-the-reference-databases#centrifuge). It is ~34 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#centrifuge). It is ~34 GB. Be sure you are in your added volume (see top of page), and it can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp -r astrobio@149.165.170.83:/vol_b/centrifuge-db/ .

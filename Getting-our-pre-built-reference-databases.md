@@ -103,7 +103,7 @@ ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral-fun
 ---
 
 ## Centrifuge
-This one was assembled as detailed [here](Building-the-reference-databases#centrifuge). It is ~21 GB compressed, and ~34 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
+This one was assembled as detailed [here](Building-the-reference-databases#centrifuge). It is ~34 GB. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
 scp -r astrobio@149.165.170.83:/vol_b/centrifuge-db/ .

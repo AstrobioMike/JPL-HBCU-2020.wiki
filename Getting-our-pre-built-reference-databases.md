@@ -106,13 +106,7 @@ ganon report --db-prefix ganon-db/ganon-complete-genomes-arc-bac-human-viral-fun
 This one was assembled as detailed [here](Building-the-reference-databases#centrifuge). It is ~21 GB compressed, and ~34 GB when fully unpacked. It can be downloaded from one of my instances with the following command (the password is the same as we've been using):
 
 ```bash
-scp astrobio@149.165.170.83:/vol_b/centrifuge-db.tar.gz .
-```
-
-And we can unpack it with:
-
-```bash
-tar -xzvf centrifuge-db.tar.gz
+scp -r astrobio@149.165.170.83:/vol_b/centrifuge-db/ .
 ```
 
 ### Example run
@@ -128,7 +122,7 @@ curl -L -o sample-1-R2.fq.gz https://ndownloader.figshare.com/files/23237460
 This is just an example. Parameters and settings are not special here. Consult their [documentation](http://www.ccb.jhu.edu/software/centrifuge/manual.shtml#wrapper) and help menu (`centrifuge -h`) while figuring out how you want to run things 🙂 
 
 ```bash
-centrifuge -x centrifuge-db/centrifuge-complete-genomes-arc-bac-human-viral \
+centrifuge -x centrifuge-db/centrifuge-complete-genomes-arc-bac-human-viral-fungi \
            -1 sample-1-R1.fq.gz -2 sample-1-R2.fq.gz \
            -S sample-1-centrifuge-out.tsv --report-file sample-1-centrifuge-report.tsv \
            -k 1 -p 6
@@ -137,5 +131,5 @@ centrifuge -x centrifuge-db/centrifuge-complete-genomes-arc-bac-human-viral \
 If helpful, we can make a kraken-style summary output, e.g.:
 
 ```bash
-centrifuge-kreport -x centrifuge-db/centrifuge-complete-genomes-arc-bac-human-viral sample-1-centrifuge-out.tsv > sample-1-centrifuge-reformatted-out.tsv
+centrifuge-kreport -x centrifuge-db/centrifuge-complete-genomes-arc-bac-human-viral-fungi sample-1-centrifuge-out.tsv > sample-1-centrifuge-reformatted-out.tsv
 ```

@@ -1,5 +1,8 @@
 This page holds the code that was used to build each of our databases.
 
+> **NOTE**  
+> This is just here to document how these were built, we don't need to run these commands as we can just take the pre-built databases as discussed [here](Getting-our-pre-built-reference-databases) 🙂 
+
 ### Page Contents
 * [Kraken2/Bracken](Building-the-reference-databases#kraken2bracken)
 * [Ganon](Building-the-reference-databases#ganon)

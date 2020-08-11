@@ -1,6 +1,6 @@
 The GNU `time` command can help us track information we want while we are running our script. The full manual page can be found [here](https://man7.org/linux/man-pages/man1/time.1.html). 
 
-**First, here is an example just with `ls` first as the program we are keeping track of:**
+**First, here is an example just with `ls` as the program we are keeping track of:**
 
 ```bash
 command time -f "\t%E real, \t%U user, \t%S sys, \t%M max_mem, \t%K av_mem, \t%P cpu" -o usage-info.txt ls

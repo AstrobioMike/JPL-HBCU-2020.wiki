@@ -8,5 +8,6 @@
 * [**Getting our metagenomic datasets**](getting-our-metagenomic-datasets)
 * [**An introduction to `screen`**](an-introduction-to-screen)
 * [**Example using GNU `time`**](Example-using-GNU-%60time%60-to-track-usage)
+* [**Analyses**](Analyses)
 * [**Recommended reading**](recommended-reading)
 * [**Citing cloud provider**](citing-cloud-provider)
